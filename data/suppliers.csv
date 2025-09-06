@@ -1,0 +1,4 @@
+supplier_id,name,country,contact_email,phone,specialty
+S001,TechCorp Solutions,USA,contact@techcorp.com,+1-555-0101,Computer Hardware
+S002,Digital Devices Inc,Canada,sales@digitaldevices.ca,+1-555-0202,Peripherals and Accessories
+S003,Workspace Furniture Co,Germany,info@workspacefurniture.de,+49-555-0303,Office Furniture

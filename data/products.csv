@@ -1,0 +1,11 @@
+product_id,name,category,price,supplier_id,description
+P001,Laptop Pro 15,Electronics,1299.99,S001,High-performance laptop with 15-inch display
+P002,Wireless Mouse,Electronics,29.99,S002,Ergonomic wireless mouse with precision tracking
+P003,Office Chair,Furniture,249.99,S003,Comfortable ergonomic office chair with lumbar support
+P004,Standing Desk,Furniture,399.99,S003,Adjustable height standing desk for healthy work
+P005,USB-C Hub,Electronics,79.99,S001,Multi-port USB-C hub with HDMI and USB 3.0
+P006,Monitor 27inch,Electronics,329.99,S002,4K UHD monitor with HDR support
+P007,Keyboard Mechanical,Electronics,149.99,S001,RGB mechanical keyboard with blue switches
+P008,Desk Lamp LED,Furniture,89.99,S003,Adjustable LED desk lamp with touch controls
+P009,Webcam HD,Electronics,69.99,S002,1080p HD webcam with auto-focus
+P010,Bookshelf,Furniture,179.99,S003,5-tier wooden bookshelf for office organization

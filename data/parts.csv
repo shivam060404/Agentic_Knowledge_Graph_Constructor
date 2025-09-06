@@ -1,0 +1,17 @@
+part_id,name,product_id,part_type,quantity,unit_cost
+PT001,15-inch LCD Screen,P001,Display,1,299.99
+PT002,Intel i7 Processor,P001,CPU,1,349.99
+PT003,16GB RAM Module,P001,Memory,2,89.99
+PT004,512GB SSD,P001,Storage,1,129.99
+PT005,Optical Sensor,P002,Sensor,1,12.99
+PT006,Wireless Receiver,P002,Connectivity,1,8.99
+PT007,Ergonomic Shell,P002,Housing,1,5.99
+PT008,Mesh Fabric,P003,Material,1,45.99
+PT009,Steel Frame,P003,Structure,1,89.99
+PT010,Hydraulic Cylinder,P003,Mechanism,1,79.99
+PT011,Height Motor,P004,Motor,1,149.99
+PT012,Control Panel,P004,Electronics,1,69.99
+PT013,Desktop Surface,P004,Surface,1,99.99
+PT014,USB-C Port,P005,Connector,1,15.99
+PT015,HDMI Port,P005,Connector,1,12.99
+PT016,USB 3.0 Port,P005,Connector,3,8.99
